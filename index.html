@@ -58,7 +58,7 @@ nav.s{background:#F5F0E8ee;backdrop-filter:blur(12px);padding-top:calc(10px + en
 .band{transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s,filter .4s;cursor:pointer}.band.dim{opacity:.35}.band.on{transform:translateX(22px);filter:brightness(1.12) drop-shadow(0 8px 14px #21171355)}
 .gal{background:var(--be)}.gh{padding-top:clamp(70px,9vw,120px)}.gh h2{font-size:clamp(44px,6vw,92px);margin-bottom:40px}
 .gg{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(110px,15vw,220px);gap:14px;padding-bottom:clamp(70px,9vw,120px)}
-.gg>div{overflow:hidden;background:var(--cr);display:grid;place-items:center;border:1px solid #38251F22;clip-path:inset(0 0 100% 0)}.gg>div svg{width:88%;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.gg>div:hover svg{transform:scale(1.1)}
+.gg>div{position:relative;overflow:hidden;background:var(--cr);display:grid;place-items:center;border:1px solid #38251F22;clip-path:inset(0 0 100% 0)}.gg>div svg{width:88%;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.gg>div:hover svg{transform:scale(1.1)}
 .gg>div:nth-child(1){grid-column:span 3;grid-row:span 2}.gg>div:nth-child(2){grid-column:span 3}.gg>div:nth-child(3){grid-column:span 2}.gg>div:nth-child(4){grid-column:span 1}.gg>div:nth-child(5){grid-column:span 2;grid-row:span 2}.gg>div:nth-child(6){grid-column:span 4}
 .mq{overflow:hidden;white-space:nowrap;background:var(--ch);color:var(--cr);padding:22px 0;font:italic 400 clamp(26px,3.6vw,50px) var(--serif)}.mq div{display:inline-block;animation:mq 32s linear infinite}.mq span{padding:0 26px}.mq b{color:var(--ca);font-weight:400}@keyframes mq{to{transform:translateX(-50%)}}
 .rv{padding-top:clamp(60px,8vw,110px);padding-bottom:clamp(60px,8vw,110px);background:#FBF7F0}.rh{display:flex;justify-content:space-between;align-items:end;margin-bottom:34px;gap:20px;flex-wrap:wrap}.rh h2{font-size:clamp(36px,4.6vw,70px)}
@@ -70,8 +70,16 @@ nav.s{background:#F5F0E8ee;backdrop-filter:blur(12px);padding-top:calc(10px + en
 footer{background:#160f0c;color:var(--be);padding:56px 0 calc(34px + env(safe-area-inset-bottom,0px));font-size:13px}footer .r{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer a{margin-right:22px}
 .cur{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px;border:1px solid var(--ca);border-radius:50%;pointer-events:none;z-index:90;transition:width .3s,height .3s,margin .3s,background .3s}.cur.h{width:68px;height:68px;margin:-34px;background:#B7835B33}
 .ck{display:block;overflow:visible}.mc{filter:drop-shadow(0 30px 30px #21171322)}
+/* fotografias reais */
+.ph{display:block;max-width:100%;margin-inline:auto;background:var(--be);overflow:hidden}
+.ph-hero{width:auto;height:min(68svh,640px);aspect-ratio:4/5;border-radius:50% 50% 24px 24px/34% 34% 24px 24px}
+.ph-ft{width:100%;max-width:560px;max-height:82svh;aspect-ratio:4/5;border-radius:50% 50% 24px 24px/34% 34% 24px 24px}
+.ph-v3{width:55%;aspect-ratio:1/1;border-radius:50%;opacity:.6;margin:0 auto 12px}
+.gg>div .ph-gal{position:absolute;left:0;top:-6%;width:100%;height:112%;max-width:none;margin:0;border-radius:0;transition:filter .8s}
+.gg>div:hover .ph-gal{filter:saturate(1.1) brightness(1.04)}
+.chip i{background-color:var(--be);background-size:cover;background-position:center}
 @media(hover:none),(max-width:900px){.cur{display:none}}
-@media(max-width:900px){.lk{display:none}.bg{display:grid!important}.hero,.ft,.dna,.bp,.mood{grid-template-columns:1fr}.hero{padding-top:100px;padding-bottom:110px}.fl{position:static;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin-top:10px}.hero .hd{display:none}.mg{grid-template-columns:1fr 1fr}.rg{grid-template-columns:1fr}.rc:nth-child(n+2){display:none}.gg{grid-template-columns:repeat(2,1fr)}.gg>div:nth-child(n){grid-column:auto;grid-row:auto}.gg>div:nth-child(1){grid-column:span 2}.bp{padding-top:70px;align-content:start}.bd{height:200vh}.sc{display:none}.chip{min-width:0}}
+@media(max-width:900px){.lk{display:none}.bg{display:grid!important}.hero,.ft,.dna,.bp,.mood{grid-template-columns:1fr}.hero{padding-top:100px;padding-bottom:110px}.fl{position:static;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin-top:10px}.hero .hd{display:none}.mg{grid-template-columns:1fr 1fr}.rg{grid-template-columns:1fr}.rc:nth-child(n+2){display:none}.gg{grid-template-columns:repeat(2,1fr)}.gg>div:nth-child(n){grid-column:auto;grid-row:auto}.gg>div:nth-child(1){grid-column:span 2}.bp{padding-top:70px;align-content:start}.bd{height:200vh}.sc{display:none}.chip{min-width:0}.ph-hero{height:auto;width:min(100%,440px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 #cl .cq{display:flex;align-items:center;gap:8px}#cl .cq button{width:28px;height:28px;border-radius:50%;border:1px solid var(--be);background:none;cursor:pointer}#cl .cq button:hover{background:var(--ch);color:#fff}
 .v3{padding:clamp(60px,8vw,110px) clamp(20px,5vw,72px);display:grid;grid-template-columns:.7fr 1.3fr;gap:40px;align-items:center;background:var(--cr)}.v3 h2{font-size:clamp(40px,5vw,76px)}
@@ -124,23 +132,27 @@ footer{background:#160f0c;color:var(--be);padding:56px 0 calc(34px + env(safe-ar
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 // ===== CONFIG DEMONSTRATIVA =====
-// Para usar fotos reais: preencha "photo" com data URI ou arquivo hospedado junto do site.
+// Fotos reais em assets/images/. "photo" = caminho; "fit" = object-fit; "pos" = object-position (ajuste o enquadramento aqui).
 const CONFIG={whats:"5511999999999",insta:"https://instagram.com/maisondouce.demo",addr:"Rua Demonstrativa, 123 — São Paulo (fictício)",hours:"Ter–Dom · 9h às 19h",
 flavors:[
-{n:"Chocolate Trufado",k:"Chocolate",s:"rich, smooth, irresistible",d:"Camadas de massa úmida de cacau, ganache aveludada e uma pitada de cacau, finalizado com raspas de chocolate feitas à mão.",p:299,sp:"#4a2a1e",cr:"#f1e3cf",gn:"#2b1810",dc:"#6b3a26",tp:"#B7835B",photo:""},
-{n:"Baunilha de Tahiti",k:"Baunilha",s:"light, airy, timeless",d:"Massa leve de baunilha, chantilly artesanal e cobertura de creme amanteigado com flores comestíveis.",p:269,sp:"#eed9b3",cr:"#fffaf0",gn:"#f7efe2",dc:"#e3c99a",tp:"#B7835B",photo:""},
-{n:"Morango & Creme",k:"Morango",s:"fresh, sweet, delicate",d:"Massa branca, recheio de creme e morangos frescos, com ganache de chocolate rosé e fruta por cima.",p:289,sp:"#f2c1c1",cr:"#fff3ef",gn:"#e46a7d",dc:"#c92f4a",tp:"#7a1f2e",photo:""},
-{n:"Red Velvet",k:"Red Velvet",s:"bold, velvety, romantic",d:"Massa aveludada vermelha, cream cheese frosting e acabamento clássico, feito para dizer o que as palavras não dizem.",p:309,sp:"#8e1f2c",cr:"#fff6ec",gn:"#fff6ec",dc:"#b3263a",tp:"#6b1620",photo:""},
-{n:"Pistache Siciliano",k:"Pistache",s:"rare, elegant, special",d:"Massa de pistache, creme de nozes e ganache verde, com pistaches triturados e um toque cítrico.",p:329,sp:"#b9cf8f",cr:"#fbf6e4",gn:"#8fb06a",dc:"#5f8a45",tp:"#e9d27a",photo:""}],
+{n:"Chocolate Trufado",k:"Chocolate",s:"rich, smooth, irresistible",d:"Camadas de massa úmida de cacau, ganache aveludada e uma pitada de cacau, finalizado com raspas de chocolate feitas à mão.",p:299,sp:"#4a2a1e",cr:"#f1e3cf",gn:"#2b1810",dc:"#6b3a26",tp:"#B7835B",photo:"assets/images/amirali-mirhashemian-cZFU60dKB6U-unsplash.jpg",fit:"cover",pos:"50% 45%"},
+{n:"Baunilha de Tahiti",k:"Baunilha",s:"light, airy, timeless",d:"Massa leve de baunilha, chantilly artesanal e cobertura de creme amanteigado com flores comestíveis.",p:269,sp:"#eed9b3",cr:"#fffaf0",gn:"#f7efe2",dc:"#e3c99a",tp:"#B7835B",photo:"assets/images/pexels-yulia-oliinychenko-849416506-19651099.jpg",fit:"cover",pos:"50% 45%"},
+{n:"Morango & Creme",k:"Morango",s:"fresh, sweet, delicate",d:"Massa branca, recheio de creme e morangos frescos, com ganache de chocolate rosé e fruta por cima.",p:289,sp:"#f2c1c1",cr:"#fff3ef",gn:"#e46a7d",dc:"#c92f4a",tp:"#7a1f2e",photo:"assets/images/food-photographer-jennifer-pallian-gRZYR210m0U-unsplash.jpg",fit:"cover",pos:"50% 45%"},
+{n:"Red Velvet",k:"Red Velvet",s:"bold, velvety, romantic",d:"Massa aveludada vermelha, cream cheese frosting e acabamento clássico, feito para dizer o que as palavras não dizem.",p:309,sp:"#8e1f2c",cr:"#fff6ec",gn:"#fff6ec",dc:"#b3263a",tp:"#6b1620",photo:"assets/images/pexels-reginaferraz-6133312.jpg",fit:"cover",pos:"50% 45%"},
+{n:"Pistache Siciliano",k:"Pistache",s:"rare, elegant, special",d:"Massa de pistache, creme de nozes e ganache verde, com pistaches triturados e um toque cítrico.",p:329,sp:"#b9cf8f",cr:"#fbf6e4",gn:"#8fb06a",dc:"#5f8a45",tp:"#e9d27a",photo:"assets/images/shoeib-abolhassani-eCPLfFocU1U-unsplash.jpg",fit:"cover",pos:"50% 45%"}],
 spin:{frames:[]},moods:[["♡","Eu quero chocolate",[0],"Para quem não precisa de motivo."],["♥","Estou apaixonado",[3,2],"Red Velvet e Morango contam o que você sente."],["✦","Estou comemorando",[1,2],"Leveza e frutas para brindar."],["❀","Quero algo especial",[4,3],"Sabores raros para momentos únicos."]],
 reviews:[["Camila R.","Experiência incrível, o bolo chegou impecável."],["Rafael T.","Sabor e acabamento de confeitaria francesa."],["Beatriz M.","Fez da nossa comemoração algo inesquecível."],["Lucas A.","O melhor chocolate que já provei."],["Joana P.","Delicado, bonito e muito saboroso."]]};
 try{const sv=JSON.parse(localStorage.getItem("md_cfg")||"null");if(sv){Object.assign(CONFIG,{brand:sv.brand,colors:sv.colors,whats:sv.whats||CONFIG.whats,insta:sv.insta||CONFIG.insta});(sv.flavors||[]).forEach((x,i)=>Object.assign(CONFIG.flavors[i],x));if(sv.reviews)CONFIG.reviews=sv.reviews;if(sv.colors){document.documentElement.style.setProperty("--ca",sv.colors.ca);document.documentElement.style.setProperty("--ch",sv.colors.ch)}}}catch(e){}
+const DEF_PHOTO=["assets/images/amirali-mirhashemian-cZFU60dKB6U-unsplash.jpg","assets/images/pexels-yulia-oliinychenko-849416506-19651099.jpg","assets/images/food-photographer-jennifer-pallian-gRZYR210m0U-unsplash.jpg","assets/images/pexels-reginaferraz-6133312.jpg","assets/images/shoeib-abolhassani-eCPLfFocU1U-unsplash.jpg"];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],F=CONFIG.flavors;
+F.forEach((f,i)=>{if(!f.photo)f.photo=DEF_PHOTO[i];if(!f.fit)f.fit="cover";if(!f.pos)f.pos="50% 45%"});
+const esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
 const rm=matchMedia("(prefers-reduced-motion:reduce)").matches,fine=matchMedia("(hover:hover) and (min-width:901px)").matches;
 const wa=t=>`https://wa.me/${CONFIG.whats}?text=${encodeURIComponent(t||"Olá! Quero criar um momento com a Maison Douce.")}`;
 const brl=n=>"R$ "+n.toLocaleString("pt-BR");
-// bolo renderizado em vetor (ou foto, se configurada)
-function cake(f){if(f.photo)return`<img class="ck" style="width:100%" loading="lazy" alt="${f.n}" src="${f.photo}" onerror="this.outerHTML=cakeSvg(F[${F.indexOf(f)}])">`;return cakeSvg(f)}
+// bolo: fotografia real (com fallback automático para o desenho vetorial se a imagem falhar)
+function cake(f,ctx="hero",pos){const i=F.indexOf(f);if(!f.photo)return cakeSvg(f);
+return`<img class="ck ph ph-${ctx}" alt="${esc(f.n)}" src="${esc(f.photo)}" style="object-fit:${esc(f.fit||"cover")};object-position:${esc(pos||f.pos||"50% 45%")}" ${ctx==="hero"?'fetchpriority="high"':'loading="lazy"'} decoding="async" onerror="this.onerror=null;this.outerHTML=cakeSvg(F[${i}])">`}
 function cakeSvg(f){
 return`<svg viewBox="0 0 400 380" class="ck" role="img" aria-label="${f.n}"><ellipse cx="200" cy="338" rx="175" ry="20" fill="#211713" opacity=".18"/><path d="M172 332h56l14 28H158z" fill="#e6ddd0"/><ellipse cx="200" cy="322" rx="170" ry="26" fill="#efe8de"/><ellipse cx="200" cy="316" rx="168" ry="23" fill="#fff" opacity=".75"/>
 <g class="g1"><rect x="85" y="236" width="230" height="72" fill="${f.sp}"/><ellipse cx="200" cy="308" rx="115" ry="14" fill="${f.sp}"/><rect x="85" y="236" width="230" height="72" fill="#000" opacity=".06"/></g>
@@ -151,10 +163,11 @@ return`<svg viewBox="0 0 400 380" class="ck" role="img" aria-label="${f.n}"><ell
 const chipBg=f=>`linear-gradient(${f.gn} 0 33%,${f.cr} 33% 52%,${f.sp} 52%)`;
 let cur=0,cart=[];
 function setMain(i,anim=true){cur=i;const f=F[i];
- const put=()=>{$("#mc1").innerHTML=cake(f);$("#mc2").innerHTML=cake(f);$("#fn").innerHTML=f.n;$("#fs").textContent=f.s;$("#fd").textContent=f.d;$("#fp").textContent=brl(f.p)+" a partir de";$("#add").disabled=f.av===false;$("#add").textContent=f.av===false?"Indisponível":"Adicionar ao carrinho →"};
+ const put=()=>{$("#mc1").innerHTML=cake(f,"hero");$("#mc2").innerHTML=cake(f,"ft");$("#fn").innerHTML=f.n;$("#fs").textContent=f.s;$("#fd").textContent=f.d;$("#fp").textContent=brl(f.p)+" a partir de";$("#add").disabled=f.av===false;$("#add").textContent=f.av===false?"Indisponível":"Adicionar ao carrinho →"};
  $$(".chip").forEach((c,j)=>c.classList.toggle("on",j===i));
  if(anim&&window.gsap&&!rm){gsap.to([".mc","#fn","#fd","#fp"],{opacity:0,y:10,filter:"blur(8px)",duration:.3,onComplete(){put();gsap.fromTo([".mc","#fn","#fd","#fp"],{opacity:0,scale:.97,filter:"blur(8px)"},{opacity:1,y:0,scale:1,filter:"blur(0)",duration:.7,ease:"power3.out"})}})}else put()}
 $("#fl").innerHTML=F.map((f,i)=>`<button class="chip" data-i="${i}"><i style="background:${chipBg(f)}"></i>${f.k}</button>`).join("");
+$$(".chip i").forEach((el,i)=>{const f=F[i];if(f.photo)el.style.background=`url(${JSON.stringify(f.photo)}) ${f.pos||"center"}/cover no-repeat,${chipBg(f)}`});
 $$(".chip").forEach(c=>c.onclick=()=>setMain(+c.dataset.i));
 $("#mg").innerHTML=CONFIG.moods.map((m,i)=>`<button class="md mag" data-i="${i}"><span>${m[0]}</span>${m[1]}</button>`).join("");
 $$(".md").forEach(b=>b.onclick=()=>{const m=CONFIG.moods[b.dataset.i];$$(".md").forEach(x=>x.classList.toggle("on",x===b));$$(".chip").forEach((c,j)=>c.classList.toggle("sug",m[2].includes(j)));$("#mm").textContent=m[3]+" Sugestões: "+m[2].map(j=>F[j].k).join(" e ")+".";setMain(m[2][0]);setTimeout(()=>$$(".chip").forEach(c=>c.classList.remove("sug")),6000)});
@@ -178,11 +191,11 @@ $$("#ly button").forEach(b=>{b.onclick=b.onmouseenter=()=>dna(+b.dataset.i)});$$
 // marquee, galeria, avaliações
 $("#mqi").innerHTML=("<span>Chocolate</span><b>✦</b><span>Baunilha</span><b>✦</b><span>Morango</span><b>✦</b><span>Red Velvet</span><b>✦</b><span>Pistache</span><b>✦</b>").repeat(4);
 const gbg=["#DCCDBB","#F5F0E8","#e9d9c3","#B7835B","#f3e8e6","#e8e4d2"];
-$("#gg").innerHTML=[0,2,1,3,4,0].map((x,i)=>`<div style="background:${gbg[i]}">${cake(F[x])}</div>`).join("");
+$("#gg").innerHTML=[0,2,1,3,4,0].map((x,i)=>`<div style="background:${gbg[i]}">${cake(F[x],"gal",i===5?"50% 30%":null)}</div>`).join("");
 let ri=0;function rev(){$("#rg").innerHTML=[0,1,2].map(k=>{const r=CONFIG.reviews[(ri+k)%5];return`<div class="rc"><div class="st">★★★★★</div>“${r[1]}”<div class="a"><i>${r[0][0]}</i><span>${r[0]}<br><small style="opacity:.6">depoimento demonstrativo</small></span></div></div>`}).join("");if(window.gsap&&!rm)gsap.from(".rc",{opacity:0,y:20,filter:"blur(6px)",stagger:.1,duration:.6})}
 $("#nx").onclick=()=>{ri=(ri+1)%5;rev()};$("#pv").onclick=()=>{ri=(ri+4)%5;rev()};
 (function(){const el=$("#v3"),S=CONFIG.spin.frames,n=S.length;
-if(n<8){el.innerHTML=`<div class="v3p">${cakeSvg(F[0])}<p class="hand">aguardando fotos reais</p><p>Estrutura pronta, sem rotação simulada. Adicione de 8 a 36 URLs de fotos do mesmo bolo, em ângulos sequenciais, em CONFIG.spin.frames.</p></div>`;return}
+if(n<8){el.innerHTML=`<div class="v3p">${cake(F[0],"v3")}<p class="hand">aguardando fotos reais</p><p>Estrutura pronta, sem rotação simulada. Adicione de 8 a 36 URLs de fotos do mesmo bolo, em ângulos sequenciais, em CONFIG.spin.frames.</p></div>`;return}
 el.innerHTML=`<img alt="Bolo em 360 graus" src="${S[0]}"><span class="vh">← ARRASTE →</span><button class="vr" id="v0">VOLTAR</button>`;
 const im=el.querySelector("img");let i=0,i0=0,x0=0,dn=false;const go=k=>{i=(k%n+n)%n;im.src=S[i]};
 new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){S.forEach(u=>{const q=new Image();q.src=u});o.disconnect()}}).observe(el);
@@ -191,11 +204,10 @@ el.onpointermove=e=>{if(dn)go(i0-Math.round((e.clientX-x0)/(el.clientWidth/n*1.4
 el.onpointerup=el.onpointercancel=()=>{dn=false;el.style.cursor="grab"};
 el.onkeydown=e=>{if(e.key==="ArrowLeft")go(i-1);if(e.key==="ArrowRight")go(i+1)};
 $("#v0").onpointerdown=e=>e.stopPropagation();$("#v0").onclick=()=>go(0)})();
-const esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
 function collect(){const sv={brand:$("#a_b").value,whats:$("#a_w").value.replace(/\D/g,""),insta:$("#a_i").value,colors:{ca:$("#a_c1").value,ch:$("#a_c2").value},flavors:F.map(()=>({})),reviews:CONFIG.reviews.map(r=>[...r])};
 $$("#adm [data-i]").forEach(x=>{sv.flavors[x.dataset.i][x.dataset.k]=x.type==="checkbox"?x.checked:x.type==="number"?+x.value:x.value});$$("#adm [data-r]").forEach(x=>{sv.reviews[x.dataset.r][x.dataset.k]=x.value});return sv}
 function admin(){let a=$("#adm");if(!a){a=document.createElement("div");a.id="adm";document.body.appendChild(a)}const on=location.hash==="#admin";a.classList.toggle("o",on);if(!on)return;
-a.innerHTML=`<div class="ai"><h2>Painel · <em>Maison Douce</em></h2><p>Demonstração sem backend: as alterações ficam salvas só neste navegador (localStorage) e refletem na loja. Não há login nem sincronização entre dispositivos. Use Exportar JSON para migrar ao Supabase.</p><div class="ag"><label>Nome<input id="a_b" value="${esc(CONFIG.brand||"MAISON DOUCE")}"></label><label>WhatsApp (DDI+DDD)<input id="a_w" value="${esc(CONFIG.whats)}"></label><label>Instagram<input id="a_i" value="${esc(CONFIG.insta)}"></label><label>Cor caramelo<input type="color" id="a_c1" value="${CONFIG.colors?.ca||"#B7835B"}"></label><label>Cor chocolate<input type="color" id="a_c2" value="${CONFIG.colors?.ch||"#38251F"}"></label></div>${F.map((f,i)=>`<fieldset><legend>${esc(f.k)}</legend><div class="ag"><label>Nome<input data-i="${i}" data-k="n" value="${esc(f.n)}"></label><label>Preço (R$)<input type="number" data-i="${i}" data-k="p" value="${f.p}"></label><label>URL da foto<input data-i="${i}" data-k="photo" value="${esc(f.photo)}"></label><label>Disponível<input type="checkbox" data-i="${i}" data-k="av" ${f.av!==false?"checked":""}></label></div><label>Descrição<textarea data-i="${i}" data-k="d">${esc(f.d)}</textarea></label></fieldset>`).join("")}<h3>Avaliações (demonstrativas)</h3>${CONFIG.reviews.map((r,i)=>`<div class="ag"><label>Nome<input data-r="${i}" data-k="0" value="${esc(r[0])}"></label><label>Texto<input data-r="${i}" data-k="1" value="${esc(r[1])}"></label></div>`).join("")}<div class="ab"><button class="btn" id="a_s">Salvar</button><button class="btn l" id="a_x" style="color:var(--ch)">Exportar JSON</button><button class="btn l" id="a_r" style="color:var(--ch)">Restaurar padrão</button><a class="btn l" href="#home" style="color:var(--ch)">Fechar</a></div></div>`;
+a.innerHTML=`<div class="ai"><h2>Painel · <em>Maison Douce</em></h2><p>Demonstração sem backend: as alterações ficam salvas só neste navegador (localStorage) e refletem na loja. Não há login nem sincronização entre dispositivos. Use Exportar JSON para migrar ao Supabase.</p><div class="ag"><label>Nome<input id="a_b" value="${esc(CONFIG.brand||"MAISON DOUCE")}"></label><label>WhatsApp (DDI+DDD)<input id="a_w" value="${esc(CONFIG.whats)}"></label><label>Instagram<input id="a_i" value="${esc(CONFIG.insta)}"></label><label>Cor caramelo<input type="color" id="a_c1" value="${CONFIG.colors?.ca||"#B7835B"}"></label><label>Cor chocolate<input type="color" id="a_c2" value="${CONFIG.colors?.ch||"#38251F"}"></label></div>${F.map((f,i)=>`<fieldset><legend>${esc(f.k)}</legend><div class="ag"><label>Nome<input data-i="${i}" data-k="n" value="${esc(f.n)}"></label><label>Preço (R$)<input type="number" data-i="${i}" data-k="p" value="${f.p}"></label><label>URL da foto<input data-i="${i}" data-k="photo" value="${esc(f.photo)}"></label><label>Enquadramento (object-position)<input data-i="${i}" data-k="pos" value="${esc(f.pos)}"></label><label>Disponível<input type="checkbox" data-i="${i}" data-k="av" ${f.av!==false?"checked":""}></label></div><label>Descrição<textarea data-i="${i}" data-k="d">${esc(f.d)}</textarea></label></fieldset>`).join("")}<h3>Avaliações (demonstrativas)</h3>${CONFIG.reviews.map((r,i)=>`<div class="ag"><label>Nome<input data-r="${i}" data-k="0" value="${esc(r[0])}"></label><label>Texto<input data-r="${i}" data-k="1" value="${esc(r[1])}"></label></div>`).join("")}<div class="ab"><button class="btn" id="a_s">Salvar</button><button class="btn l" id="a_x" style="color:var(--ch)">Exportar JSON</button><button class="btn l" id="a_r" style="color:var(--ch)">Restaurar padrão</button><a class="btn l" href="#home" style="color:var(--ch)">Fechar</a></div></div>`;
 $("#a_s").onclick=()=>{try{localStorage.setItem("md_cfg",JSON.stringify(collect()))}catch(e){$("#a_s").textContent="Armazenamento indisponível";return}location.hash="#home";location.reload()};
 $("#a_r").onclick=()=>{try{localStorage.removeItem("md_cfg")}catch(e){}location.hash="#home";location.reload()};
 $("#a_x").onclick=()=>{$(".ab").insertAdjacentHTML("afterend",`<textarea style="height:180px" readonly>${esc(JSON.stringify(collect(),null,1))}</textarea>`)}}
@@ -203,6 +215,7 @@ addEventListener("hashchange",admin);admin();
 // builder: monta o bolo no scroll
 $("#bk").innerHTML=cakeSvg(F[0]);
 setMain(0,false);rev();
+(window.requestIdleCallback||setTimeout)(()=>F.forEach(f=>{if(f.photo){const q=new Image();q.src=f.photo}}));
 function init(){
  if(!window.gsap){$("#pre").remove();return}
  gsap.registerPlugin(ScrollTrigger);
@@ -217,7 +230,7 @@ function init(){
   ScrollTrigger.create({trigger:"#bd",start:`${i*22+4}% top`,end:`${i*22+26}% top`,onToggle:e=>{if(e.isActive)$$("#stp div").forEach((d,j)=>d.classList.toggle("on",j===i))}})});
  gsap.set("#bk .g1b",{opacity:0,y:-70});T.to("#bk .g1b",{opacity:1,y:0,duration:1},0.3);
  $$(".gg>div").forEach((g,i)=>gsap.to(g,{clipPath:"inset(0 0 0% 0)",duration:1.1,delay:(i%3)*.08,ease:"power4.out",scrollTrigger:{trigger:g,start:"top 90%"}}));
- $$(".gg>div svg").forEach(s=>gsap.fromTo(s,{yPercent:-4},{yPercent:4,ease:"none",scrollTrigger:{trigger:s,scrub:true}}));
+ $$(".gg>div .ck").forEach(s=>gsap.fromTo(s,{yPercent:-4},{yPercent:4,ease:"none",scrollTrigger:{trigger:s,scrub:true}}));
  $$(".mood h2,.ft h2,.dna h2,.gh h2,.rh h2,.end h2").forEach(h=>gsap.from(h,{y:50,opacity:0,filter:"blur(10px)",duration:1.1,ease:"power3.out",scrollTrigger:{trigger:h,start:"top 88%"}}));
  $$(".md").forEach((m,i)=>gsap.from(m,{y:60,opacity:0,delay:i*.1,duration:.9,scrollTrigger:{trigger:m,start:"top 92%"}}));
  const p=$("#fp1"),n=p.getTotalLength();gsap.set(p,{strokeDasharray:n,strokeDashoffset:n});gsap.to(p,{strokeDashoffset:0,ease:"none",scrollTrigger:{trigger:".end",start:"top 70%",end:"center center",scrub:true}});
